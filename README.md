@@ -9,9 +9,11 @@ In your repository's `.github/renovate.json`:
 ```json
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>iwamot/renovate-config"]
+  "extends": ["github>iwamot/renovate-config#vX.X.X"]
 }
 ```
+
+Pin the preset to a release tag, so a change to the preset reaches your repository as a Renovate PR rather than at once.
 
 ## Validation
 
