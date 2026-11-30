@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       renovate:
-        specifier: 45.3.2
-        version: 45.3.2(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.4.0
+        version: 45.4.0(supports-color@7.2.0)(typanion@3.14.0)
 
 packages:
 
@@ -449,8 +449,8 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@renovatebot/base-image@14.1.1':
-    resolution: {integrity: sha512-p6wSxUUhSYrA2nE1AEszHqxbs8iXt41N4Z9XXKG3Bk4zRdlsq/364H2qIS9TrQz09rw6IjwQOZExo5GtvfPzlQ==}
+  '@renovatebot/base-image@14.2.0':
+    resolution: {integrity: sha512-xJXCJysbHoOLzOnGJ0WazdieuUuBUNUeOHXk1ifHvI+qHKEfiKrCGiZ5PyHJoYQNQo6NgC8nMv6wMaI0q8Zlrg==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -610,8 +610,8 @@ packages:
   '@types/unist@3.0.3':
     resolution: {integrity: sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q==}
 
-  '@yarnpkg/core@4.9.1':
-    resolution: {integrity: sha512-P8H10ehQBFWL5eR1y/8nLRzFHx1yumgE9P1DQjJ+EIVvqeWo0MjbwQ+ZJjPDT+HqVDslE+e6I/9GrJ7Arbx/8A==}
+  '@yarnpkg/core@4.9.3':
+    resolution: {integrity: sha512-F8E43KDB1tCMK4UoIFLqqoxsccj2IEJl97DiXjzDCZu2xWP49Evmv/luOHCjDs+Uihdjctr0e9kS6ZS+RBp6Sw==}
     engines: {node: '>=18.12.0'}
 
   '@yarnpkg/fslib@3.1.5':
@@ -852,8 +852,8 @@ packages:
     resolution: {integrity: sha512-VLCgQYlnbRJv76ZJesXhlqNvUU58rPxscLqWf1OavLJXwkir3ouJ4GTSHLtZ+MHXv8d5TxxLppzrThtz2Np63w==}
     hasBin: true
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.1:
+    resolution: {integrity: sha512-5C1f5EJPk6MZcJQRmWrfv8T5Vo+9H/OIZTOJdrTAZlmQDeMdmZxMQD6IHJMkvmF253SajbDvJ8UHJy3xjj9tyA==}
     engines: {node: '>= 8'}
 
   css-select@5.2.2:
@@ -1850,8 +1850,8 @@ packages:
     resolution: {integrity: sha512-3O/iVVsJAPsOnpwWIeD+d6z/7PmqApyQePUtCndjatj/9I5LylHvt5qluFaBT3I5h3r1ejfR056c+FCv+NnNXg==}
     engines: {node: 18 || 20 || >=22}
 
-  path-scurry@3.0.0:
-    resolution: {integrity: sha512-1pTbQqH1wIwMi/eleQ5leFTTCkzFsPcgXNjwOA8YGGW/W4/kHT3dssE7Z6NH+zuqNLOzOB0uaD61yl7cAcVhgg==}
+  path-scurry@3.0.1:
+    resolution: {integrity: sha512-ZExgttsvr/PNrWDTZWIMVF37B9KZ9XvSUKqD5AsU31vtfJPMMNchDyvIidHwXMAF28QUUNM6YgYVdZIVbESVeQ==}
     engines: {node: 18 || 20 || >=22}
 
   pend@1.2.0:
@@ -1937,8 +1937,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.3.2:
-    resolution: {integrity: sha512-+aWuZdFhLhVq8aPR0K6qEQfwZlZzsiKjRynqvkFL9oYy4H9q7q67wNqREORs8ebYGMXPT8JGYhczNMxNp2evnw==}
+  renovate@45.4.0:
+    resolution: {integrity: sha512-xc/nMBSag0iyM5dDEx7ybIYRo7aKqA/b7TSc/YSPHgk4Q8h22tHUEZ/kisZl0SVlSqEQwHxpg7bXc1StV9og1A==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -2951,7 +2951,7 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
-  '@renovatebot/base-image@14.1.1(zod@4.6.7)':
+  '@renovatebot/base-image@14.2.0(zod@4.6.7)':
     dependencies:
       '@containerbase/base': 15.0.1(zod@4.6.7)
     optionalDependencies:
@@ -3126,7 +3126,7 @@ snapshots:
 
   '@types/unist@3.0.3': {}
 
-  '@yarnpkg/core@4.9.1(typanion@3.14.0)':
+  '@yarnpkg/core@4.9.3(typanion@3.14.0)':
     dependencies:
       '@arcanis/slice-ansi': 1.1.1
       '@types/semver': 7.8.0
@@ -3139,7 +3139,7 @@ snapshots:
       chalk: 4.1.2
       ci-info: 4.5.0
       clipanion: 4.0.0-rc.4(typanion@3.14.0)
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.1
       diff: 5.2.2
       dotenv: 16.6.1
       es-toolkit: 1.53.2
@@ -3178,7 +3178,7 @@ snapshots:
       '@yarnpkg/parsers': 3.1.0
       chalk: 4.1.2
       clipanion: 4.0.0-rc.4(typanion@3.14.0)
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.1
       fast-glob: 3.3.3
       micromatch: 4.0.8
       tslib: 2.9.1
@@ -3381,7 +3381,7 @@ snapshots:
 
   cronstrue@3.43.0: {}
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.1:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -3617,7 +3617,7 @@ snapshots:
 
   foreground-child@3.3.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.1
       signal-exit: 4.1.0
 
   formdata-polyfill@4.0.10:
@@ -3740,7 +3740,7 @@ snapshots:
     dependencies:
       minimatch: 11.0.9
       minipass: 7.1.3
-      path-scurry: 3.0.0
+      path-scurry: 3.0.1
 
   glob@6.0.4:
     dependencies:
@@ -4577,7 +4577,7 @@ snapshots:
       lru-cache: 11.5.3
       minipass: 7.1.3
 
-  path-scurry@3.0.0:
+  path-scurry@3.0.1:
     dependencies:
       lru-cache: 11.5.3
       minipass: 7.1.3
@@ -4694,7 +4694,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.3.2(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.4.0(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1139.0
       '@aws-sdk/client-ec2': 3.1139.0
@@ -4727,7 +4727,7 @@ snapshots:
       '@pnpm/parse-overrides': 1001.0.4
       '@qnighy/marshal': 0.1.3
       '@redis/client': 6.3.1(@opentelemetry/api@1.10.0)
-      '@renovatebot/base-image': 14.1.1(zod@4.6.7)
+      '@renovatebot/base-image': 14.2.0(zod@4.6.7)
       '@renovatebot/detect-tools': 5.0.0
       '@renovatebot/good-enough-parser': 4.0.3
       '@renovatebot/osv-offline': 4.5.11(supports-color@7.2.0)(zod@4.6.7)
@@ -4735,7 +4735,7 @@ snapshots:
       '@renovatebot/pgp': 2.0.6
       '@renovatebot/ruby-semver': 6.0.0
       '@sindresorhus/is': 8.1.0
-      '@yarnpkg/core': 4.9.1(typanion@3.14.0)
+      '@yarnpkg/core': 4.9.3(typanion@3.14.0)
       '@yarnpkg/parsers': 3.1.0
       adm-zip: 0.6.1
       ae-cvss-calculator: 1.0.13
