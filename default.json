@@ -4,7 +4,8 @@
     "`security:minimumReleaseAgeNpm` is ignored so that every datasource that reports release timestamps waits the same one day.",
     "One day is what the repositories set for their package managers: `minimumReleaseAge: 1440` in `pnpm-workspace.yaml` (read by aube and by the pnpm that Renovate runs), `exclude-newer = \"1 day\"` for uv and `minimum_release_age = \"1d\"` for mise. A shorter window here would propose versions their resolvers decline to take, leaving lockfiles that a frozen install then rejects.",
     "Raising it for npm alone would not buy protection either, since a local `aube add` still resolves at one day. Raise the package managers together with this if it ever needs to be stricter.",
-    "With `timestamp-optional`, an update that carries no release timestamp is proposed without waiting. The Docker datasource takes timestamps only from Docker Hub, so updates to images on other registries are not delayed, and neither are `pin` updates."
+    "With `timestamp-optional`, an update that carries no release timestamp is proposed without waiting. The Docker datasource takes timestamps only from Docker Hub, so updates to images on other registries are not delayed, and neither are `pin` updates.",
+    "Branches are rebased only when they conflict. Rebasing every open branch each time the base branch moves reruns all their checks at once, which holds up the jobs of other repositories. A branch that is behind still merges on the checks it passed, so repositories must not require branches to be up to date before merging, or the automerge waits for a conflict that never comes; a combination that breaks only after merging shows in the checks that run on the base branch."
   ],
   "extends": [
     "config:best-practices",
@@ -23,6 +24,7 @@
   "minimumReleaseAge": "1 day",
   "minimumReleaseAgeBehaviour": "timestamp-optional",
   "timezone": "Asia/Tokyo",
+  "rebaseWhen": "conflicted",
   "lockFileMaintenance": {
     "description": [
       "Turns off the weekly refresh that `config:best-practices` enables through `:maintainLockFilesWeekly`. Transitive dependencies move only with the direct ones that need them, and a daily scheduled validate run catches advisories through each repository's audit (uv audit, aube audit, govulncheck).",
