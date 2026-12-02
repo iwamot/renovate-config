@@ -80,6 +80,23 @@
       "groupName": "uv"
     },
     {
+      "description": "Update local and container Rust together",
+      "matchManagers": [
+        "mise",
+        "dockerfile"
+      ],
+      "matchPackageNames": [
+        "rust-lang/rust",
+        "rust"
+      ],
+      "matchUpdateTypes": [
+        "major",
+        "minor",
+        "patch"
+      ],
+      "groupName": "rust"
+    },
+    {
       "description": "Update the Bun runtime and its API types together",
       "matchManagers": [
         "mise",
